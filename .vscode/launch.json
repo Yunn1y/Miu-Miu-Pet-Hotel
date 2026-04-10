@@ -1,0 +1,11 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "MiuMiuDemo",
+            "request": "launch",
+            "mainClass": "MiuMiuDemo",
+            "projectName": "Project OOP_46020247"
+        }
+    ]
+}

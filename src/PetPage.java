@@ -19,7 +19,7 @@ public class PetPage extends JFrame implements ActionListener
         setLayout(new BorderLayout());// set layout
 
         //Banner Image56i 
-        ImageIcon banner =new ImageIcon("pet_form.png");// load the image
+        ImageIcon banner =new ImageIcon("assets\\pet_form.png");// load the image
         Image newImg = banner.getImage().getScaledInstance(600, 400, Image.SCALE_SMOOTH);// set and adjust the size of an image
         banner = new ImageIcon(newImg);// convert back to ImageIcon
         JLabel bannerLabel = new JLabel(banner,JLabel.CENTER);// create a label to hold the image

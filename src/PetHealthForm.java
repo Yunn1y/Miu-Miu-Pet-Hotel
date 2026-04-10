@@ -81,7 +81,7 @@ public class PetHealthForm implements ActionListener {
         JPanel footerPanel = new JPanel(new BorderLayout());
 
         // Banner (optional)
-        ImageIcon banner = new ImageIcon("footbanner.png");
+        ImageIcon banner = new ImageIcon("assets\\footbanner.png");
         Image img = banner.getImage().getScaledInstance(600, 250, Image.SCALE_SMOOTH);
         JLabel bannerLabel = new JLabel(new ImageIcon(img));
         footerPanel.add(bannerLabel, BorderLayout.NORTH);

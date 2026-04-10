@@ -106,7 +106,7 @@ public class owner extends JFrame implements ActionListener {
         ownerDetails.add(formPanel, BorderLayout.CENTER);
 
         // ===== Banner Image =====
-        ImageIcon originalIcon = new ImageIcon("pet_owner.png");
+        ImageIcon originalIcon = new ImageIcon("assets\\pet_owner.png");
         Image img = originalIcon.getImage();
         Image resizedImg = img.getScaledInstance(600, 300, Image.SCALE_SMOOTH);
         JLabel bannerLabel = new JLabel(new ImageIcon(resizedImg));

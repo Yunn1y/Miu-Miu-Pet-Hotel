@@ -24,7 +24,7 @@ public class lastpage extends JFrame implements ActionListener { // added implem
         add(label, BorderLayout.NORTH);
 
         // image
-        ImageIcon banner = new ImageIcon("banner.png");// load the image
+        ImageIcon banner = new ImageIcon("assets\\banner.png");// load the image
         Image img = banner.getImage();
         Image adjustimgsize = img.getScaledInstance(600, 400, Image.SCALE_SMOOTH);// set and adjust the size of an image
         ImageIcon adjustedIcon = new ImageIcon(adjustimgsize);

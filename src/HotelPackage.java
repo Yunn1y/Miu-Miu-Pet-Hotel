@@ -53,19 +53,19 @@ public class HotelPackage {
 
         JPanel pnlCubical = new JPanel(new BorderLayout());
         pnlCubical.add(rbCubical, BorderLayout.NORTH);
-        ImageIcon cubicalIcon = new ImageIcon("cubicle_hotel.png");
+        ImageIcon cubicalIcon = new ImageIcon("assets\\cubicle_hotel.png");
         Image cubicalImg = cubicalIcon.getImage().getScaledInstance(320, 300, Image.SCALE_SMOOTH);
         pnlCubical.add(new JLabel(new ImageIcon(cubicalImg)), BorderLayout.CENTER);
 
         JPanel pnlDeluxe = new JPanel(new BorderLayout());
         pnlDeluxe.add(rbDeluxe, BorderLayout.NORTH);
-        ImageIcon deluxeIcon = new ImageIcon("deluxe_hotel.png");
+        ImageIcon deluxeIcon = new ImageIcon("assets\\deluxe_hotel.png");
         Image deluxeImg = deluxeIcon.getImage().getScaledInstance(320, 300, Image.SCALE_SMOOTH);
         pnlDeluxe.add(new JLabel(new ImageIcon(deluxeImg)), BorderLayout.CENTER);
 
         JPanel pnlLuxury = new JPanel(new BorderLayout());
         pnlLuxury.add(rbLuxury, BorderLayout.NORTH);
-        ImageIcon luxuryIcon = new ImageIcon("luxury_hotel.png");
+        ImageIcon luxuryIcon = new ImageIcon("assets\\luxury_hotel.png");
         Image luxuryImg = luxuryIcon.getImage().getScaledInstance(320, 300, Image.SCALE_SMOOTH);
         pnlLuxury.add(new JLabel(new ImageIcon(luxuryImg)), BorderLayout.CENTER);
 
